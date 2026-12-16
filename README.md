@@ -5075,6 +5075,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 
 ### 🔬 <a name="science--research"></a>Science & Research
 
+- [3GPP Scout](https://3gppscout.com/mcp/) `https://api.3gppscout.com/mcp/`
+  [![3GPP Scout MCP connector](https://glama.ai/mcp/connectors/com.3gppscout/scout/badges/score.svg)](https://glama.ai/mcp/connectors/com.3gppscout/scout)
+  🔐 - Search 3GPP specifications, TDocs, meeting decisions and company positions, cited by spec, version and clause.
 - [AgingResearch.News](https://agingresearch.news/connect) `https://agingresearch.news/api/mcp`
   [![AgingResearch.News MCP connector](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news/badges/score.svg)](https://glama.ai/mcp/connectors/news.agingresearch/agingresearch-news)
   🔓 - Search new aging research papers, their evidence, clinical trials, grants and drug programs; sign in to follow topics.
